@@ -22,9 +22,9 @@
 
 [BiliBili](https://www.bilibili.com/video/BV1rf4y1p749/)
 
-![](assets/main.jpg)
+![](images/main.jpg)
 
-![examples](assets/examples.jpg)
+![examples](images/examples.jpg)
 
 ### 快捷键
 
