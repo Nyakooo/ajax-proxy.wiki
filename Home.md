@@ -52,7 +52,7 @@
 
 ##### 实际测试拦截
 
-![examples](images/examples.jpg)
+![examples](images/examples.png)
 
 ### 快捷键
 
