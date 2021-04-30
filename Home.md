@@ -2,7 +2,7 @@
 
 > Chrome extension & edge-extension
 >
-> 轻量级Ajax代理 数据劫持并修改响应 & 重定向 URL
+> 轻量级 Ajax 代理 数据劫持并修改响应 & 重定向 URL
 
 - [x] XMLHttpRequest、fetch 代理
 - [x] XMLHttpRequest、fetch 重定向
@@ -14,6 +14,18 @@
 - [x] 快捷键映射
 - [x] 命中率统计
 
+### 前言
+最开始是为了解决开发当中，前后端调试出现数据被篡改或出现异常的情况，从而导致开发进度阻塞
+也去使用过类似Mock.js的方式去本地处理，但硬编码对于开发者来说并不友好。
+**AjaxProxy**虽说可以修改响应数据，但也是要在接口存在的情况下。前置条件相对比较局限.
+基于此我正在着手开发一套新的工具: **MockServer** ,也就延伸出相对应的`请求重定向`的功能。
+重定向功能更新在**1.8**版本里。新增域名匹配规则，重定向到指定位置。增加请求头设置功能。
+
+简单阐述一下 **MockServer** 终端工具:
+主要功能: 
+  1. `Design` 设计接口及mock数据能力
+  2. 可编译`Swagger`文件，自动生成对应Mock接口的服务器
+
 ### 使用示例
 
 > 视频使用示例
@@ -22,7 +34,13 @@
 
 [BiliBili](https://www.bilibili.com/video/BV1rf4y1p749/)
 
-![](images/main.jpg)
+### 效果展示
+
+![interceptor](images/interceptor.png)
+
+![jsonEditor](images/jsonEditor.png)
+
+![redirectEdit](images/redirectEdit.png)
 
 ![examples](images/examples.jpg)
 
