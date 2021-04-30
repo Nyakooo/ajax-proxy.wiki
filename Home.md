@@ -40,7 +40,7 @@
 
 ##### 主面板
 
-![interceptor](images/interceptor.png)
+![interceptor](images/intercept.png)
 
 ##### 可视化编辑响应数据
 
