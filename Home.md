@@ -50,6 +50,8 @@
 
 ![interceptor](images/intercept.png)
 
+![interceptor-1](images/interceptor-1.png)
+
 ##### 可视化编辑响应数据
 
 ![jsonEditor](images/jsonEditor.png)
@@ -60,7 +62,9 @@
 
 ##### 实际测试拦截
 
-![examples](images/examples.png)
+![examples1](images/antd-ajaxproxy.png)
+
+![examples1](images/zhihu-ajaxproxy.png)
 
 ### 快捷键
 
