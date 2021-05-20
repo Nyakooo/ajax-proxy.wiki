@@ -25,6 +25,12 @@
 1. `Design` 设计接口及 mock 数据能力
 2. 可编译`Swagger`文件，自动生成对应 Mock 接口的服务器
 
+### 地址
+
+- [Chrome 版](https://chrome.google.com/webstore/detail/ajaxproxy/jbikjaejnjfbloojafllmdiknfndgljo)
+- [Chromium 内核 Edge 版](https://microsoftedge.microsoft.com/addons/detail/ajaxproxy/iladajdkobpmadjfpeginhngnneaoefi?hl=zh-CN)
+- [Firefox 版](https://addons.mozilla.org/zh-CN/firefox/addon/ajaxproxy/?utm_source=addons.mozilla.org&utm_medium=referral&utm_content=search)
+
 ### 使用示例
 
 > 视频使用示例
