@@ -64,6 +64,7 @@
 ## 常见问题
 
 1. 数据拦截不起作用
+
    方法 1: 可以通过切换 `interceptor` 和 `redirector` 来刷新 Ajax 引用问题
    ![issues_checked](images/issues_checked.png)
 
