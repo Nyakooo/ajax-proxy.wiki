@@ -61,6 +61,14 @@
 
 ![examples1](images/zhihu-ajaxproxy.png)
 
+## 常见问题
+
+1. 数据拦截不起作用
+   方法 1: 可以通过切换 `interceptor` 和 `redirector` 来刷新 Ajax 引用问题
+   ![issues_checked](images/issues_checked.png)
+   方法 2: 可以在开发者工具的`网络（network）`里面，通过 ☑️ 禁用缓存
+   ![issues_disabled_cache](images/issues_disabled_cache.png)
+
 ### 快捷键
 
 | Commands    |          |
@@ -75,7 +83,7 @@
 - v1.9.x
   - Rename to Ajax Proxy
   - 优化部分丢帧问题
-  - 修复已知bug
+  - 修复已知 bug
 - v1.8
   - 增加复制功能
   - 增加请求重定向
