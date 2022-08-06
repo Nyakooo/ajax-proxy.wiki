@@ -66,6 +66,7 @@
 1. 数据拦截不起作用
    方法 1: 可以通过切换 `interceptor` 和 `redirector` 来刷新 Ajax 引用问题
    ![issues_checked](images/issues_checked.png)
+
    方法 2: 可以在开发者工具的`网络（network）`里面，通过 ☑️ 禁用缓存
    ![issues_disabled_cache](images/issues_disabled_cache.png)
 
