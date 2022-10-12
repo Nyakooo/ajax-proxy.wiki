@@ -1,45 +1,49 @@
-# Ajax proxy
+<br>
 
-> Chrome、Edge、Firefox
+<h1 align="center">Ajax Proxy</h1>
 
-- [x] 响应劫持
-- [x] 重定向
-- [x] 中/英支持
-- [x] JSON 编辑器
-- [x] 标签、筛选
-- [x] 数据备份/恢复
-- [x] 快捷键
-- [x] 命中率统计
+<br>
 
-### 前言
+<h4 align="center">一款基于Chromium内核的浏览器插件 · 面向开发者的工具 · 用于Web端接口数据的修改</h4>
 
-最开始是为了解决开发当中，前后端调试出现数据被篡改或出现异常的情况，从而导致开发进度阻塞
-也去使用过类似 Mock.js 的方式去本地处理，但硬编码对于开发者来说并不友好。
-**AjaxProxy**虽说可以修改响应数据，但也是要在接口存在的情况下。前置条件相对比较局限.
-基于此我正在着手开发一套新的工具: **MockServer** ,也就延伸出相对应的`请求重定向`的功能。
-重定向功能更新在**1.8**版本里。新增域名匹配规则，重定向到指定位置。增加请求头设置功能。
+<p align="center">
+  <a href="https://github.com/g0ngjie/ajax-proxy/blob/master/LICENSE">
+    <img alt="GitHub" src="https://img.shields.io/github/license/g0ngjie/ajax-proxy"/>
+  </a>
+  <a href="https://chrome.google.com/webstore/detail/ajax-proxy/jbikjaejnjfbloojafllmdiknfndgljo" target="__blank">
+    <img src="https://img.shields.io/chrome-web-store/v/jbikjaejnjfbloojafllmdiknfndgljo.svg?logo=Google%20Chrome&logoColor=white&color=red&style=flat-square" alt="chrome web store">
+  </a>
+  <a href="https://chrome.google.com/webstore/detail/ajax-proxy/jbikjaejnjfbloojafllmdiknfndgljo" target="__blank">
+    <img src="https://img.shields.io/chrome-web-store/stars/jbikjaejnjfbloojafllmdiknfndgljo.svg?logo=Google%20Chrome&logoColor=white&color=red&style=flat-square" alt="chrome rating">
+  </a>
+  <!-- Temporary badges for edge -->
+  <a href="https://microsoftedge.microsoft.com/addons/detail/ajax-proxy/iladajdkobpmadjfpeginhngnneaoefi" target="__blank">
+    <img src="https://img.shields.io/badge/dynamic/json?label=edge%20add-on&style=flat-square&prefix=v&query=%24.version&url=https%3A%2F%2Fmicrosoftedge.microsoft.com%2Faddons%2Fgetproductdetailsbycrxid%2Filadajdkobpmadjfpeginhngnneaoefi" alt="edge addons">
+  </a>
+  <a href="https://microsoftedge.microsoft.com/addons/detail/ajax-proxy/iladajdkobpmadjfpeginhngnneaoefi" target="__blank">
+    <img src="https://img.shields.io/badge/dynamic/json?label=users&style=flat-square&query=%24.activeInstallCount&url=https%3A%2F%2Fmicrosoftedge.microsoft.com%2Faddons%2Fgetproductdetailsbycrxid%2Filadajdkobpmadjfpeginhngnneaoefi" alt="edge users">
+  </a>
+</p>
 
-简单阐述一下 **MockServer** 终端工具:
-主要功能:
+## 适用场景
 
-1. `Design` 设计接口及 mock 数据能力
-2. 可编译`Swagger`文件，自动生成对应 Mock 接口的服务器
+- 当需数据无法满足预期结果，需要 `Mock` 时
+- 当我们在开发或者生产阶段需要验证一些 **异常场景** 或者 **临界值** 时
+- 当开发阶段数据频繁变更，导致页面无法正常联调时
+- 当某个接口 404 时
+<!-- - 当 ... ... -->
 
-### 地址
+## 安装
 
-- [Chrome 版](https://chrome.google.com/webstore/detail/ajaxproxy/jbikjaejnjfbloojafllmdiknfndgljo)
-- [Chromium 内核 Edge 版](https://microsoftedge.microsoft.com/addons/detail/ajaxproxy/iladajdkobpmadjfpeginhngnneaoefi?hl=zh-CN)
-- [Firefox 版](https://addons.mozilla.org/zh-CN/firefox/addon/ajaxproxy/?utm_source=addons.mozilla.org&utm_medium=referral&utm_content=search)
+[Edge 版本](https://microsoftedge.microsoft.com/addons/detail/ajax-proxy/iladajdkobpmadjfpeginhngnneaoefi)
 
-### 使用示例
+[Chrome 版本](https://chrome.google.com/webstore/detail/ajax-proxy/jbikjaejnjfbloojafllmdiknfndgljo)
 
-> 视频使用示例
+## 效果展示
 
-[Youtube](https://youtu.be/ckxhh98Yi-g)
+[Youtube](https://www.youtube.com/watch?v=F__7LXBqnvQ)
 
-[BiliBili](https://www.bilibili.com/video/BV1rf4y1p749/)
-
-### 效果展示
+[BiliBili](https://www.bilibili.com/video/BV1KB4y1j7Gm)
 
 ##### 主面板
 
@@ -65,11 +69,11 @@
 
 1. 数据拦截不起作用
 
-   方法 1: 可以通过切换 `interceptor` 和 `redirector` 来刷新 Ajax 引用问题
-   ![issues_checked](images/issues_checked.png)
+   - 方法 1: 可以通过切换 `interceptor` 和 `redirector` 来刷新 Ajax 引用问题
+     ![issues_checked](images/issues_checked.png)
 
-   方法 2: 可以在开发者工具的`网络（network）`里面，通过 ☑️ 禁用缓存
-   ![issues_disabled_cache](images/issues_disabled_cache.png)
+   - 方法 2: 可以在开发者工具中的`网络（network）`里面，通过 ☑️ 禁用缓存
+     ![issues_disabled_cache](images/issues_disabled_cache.png)
 
 ### 快捷键
 
@@ -80,7 +84,27 @@
 | Shift+Alt+W | 全屏     |
 | Shift+Alt+S | 调整尺寸 |
 
-### 更新说明
+## 源码使用方式
+
+1. 下载对应版本的 [Source code](https://github.com/g0ngjie/ajax-proxy/releases) 解压
+2. 浏览器打开 `开发者模式`
+3. 加载解压后的文件夹
+
+## 测试用例
+
+下载 [Interceptor.test.json](https://github.com/g0ngjie/ajax-proxy/blob/master/Interceptor.test.json)
+
+分别使用在 [掘金](https://juejin.cn/) 首页、[百度翻译](https://fanyi.baidu.com/) 两个网站测试
+
+1. 掘金: 直接在首页查看效果；
+2. 百度翻译: 随便翻译点内容即可；
+3. 也可以直接在[Swagger](https://petstore.swagger.io/)中测试
+
+## License
+
+Ajax Proxy is MIT licensed.
+
+<!-- ### 更新说明
 
 - v1.9.x
   - Rename to Ajax Proxy
@@ -101,4 +125,4 @@
 - v1.4
   - 命中率展示
 - v1.2
-  - JSON 编辑器
+  - JSON 编辑器 -->
